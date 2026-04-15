@@ -10,11 +10,11 @@ export default function Footer() {
           <div className="md:col-span-5 flex flex-col gap-5 text-left">
             <div className="flex items-center gap-2">
               <span className="material-symbols-outlined text-primary text-3xl">hourglass_bottom</span>
-              <h2 className="text-2xl font-bold font-display text-text-main">KubeTimer</h2>
+              <h2 className="text-2xl font-bold font-display text-text-main">Kubetimer</h2>
             </div>
             <p className="text-text-main/80 leading-relaxed font-sans max-w-sm">
-              An event-driven operator designed to eliminate resource waste.
-              Created by <span className="font-bold text-text-main">Ryan Carvalho</span> as a University Final Project.
+              An event-driven operator designed to allow the creation of temporary applications, eliminating resource waste.
+              Created by <span className="font-bold text-text-main">Ryan Carvalho</span> as a University final project.
             </p>
             <div className="flex gap-2 mt-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/40 border border-yellow-600/10 text-xs font-semibold text-yellow-800">
@@ -32,13 +32,10 @@ export default function Footer() {
           <div className="md:col-span-3 md:col-start-7 flex flex-col gap-4 text-left">
             <h3 className="text-lg font-bold font-display text-primary border-b border-yellow-600/20 pb-2 mb-2 w-fit">Connect</h3>
             <nav className="flex flex-col gap-3">
-              <a className="group flex items-center gap-2 text-text-main/80 hover:text-primary transition-colors duration-200" href="https://github.com/kubetimer" target="_blank" rel="noopener noreferrer">
+              <a className="group flex items-center gap-2 text-text-main/80 hover:text-primary transition-colors duration-200" href="https://github.com/kubetimer/kubetimer" target="_blank" rel="noopener noreferrer">
                 <span className="material-symbols-outlined text-lg">code</span>GitHub Repository
               </a>
-              <a className="group flex items-center gap-2 text-text-main/80 hover:text-primary transition-colors duration-200" href="#">
-                <span className="material-symbols-outlined text-lg">chat_bubble</span>Twitter / X
-              </a>
-              <a className="group flex items-center gap-2 text-text-main/80 hover:text-primary transition-colors duration-200" href="#">
+              <a className="group flex items-center gap-2 text-text-main/80 hover:text-primary transition-colors duration-200" href="mailto:ryanjorgeac@gmail.com">
                 <span className="material-symbols-outlined text-lg">mail</span>Email Contact
               </a>
               <Link className="group flex items-center gap-2 text-text-main/80 hover:text-primary transition-colors duration-200" to="/blog">
@@ -51,7 +48,7 @@ export default function Footer() {
           <div className="md:col-span-3 md:col-start-10 flex flex-col gap-4 text-left">
             <h3 className="text-lg font-bold font-display text-primary border-b border-yellow-600/20 pb-2 mb-2 w-fit">Open Source</h3>
             <p className="text-text-main/80 text-sm leading-relaxed mb-2 font-sans">
-              KubeTimer is free for academic and commercial use. We believe in accessible tooling for everyone.
+              Kubetimer is free for academic and commercial use. We believe in accessible tooling for everyone.
             </p>
             <div className="bg-white/50 p-4 rounded-lg border border-yellow-600/10 shadow-sm">
               <div className="flex items-center gap-2 mb-1 text-primary">
@@ -67,7 +64,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-8 mt-8 border-t border-yellow-600/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-text-muted font-sans">
-          <p>&copy; 2024 KubeTimer. All rights reserved.</p>
+          <p>&copy; 2026 Kubetimer. All rights reserved.</p>
           <div className="flex items-center gap-6">
             <a className="hover:text-primary transition-colors" href="#">Privacy Policy</a>
             <a className="hover:text-primary transition-colors" href="#">Terms of Service</a>

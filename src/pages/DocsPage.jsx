@@ -98,14 +98,14 @@ export default function DocsPage() {
           <div className="markdown-content">
             <h1 className="font-display text-4xl font-bold text-text-main mb-4 tracking-tight">Installation Guide</h1>
             <p className="text-lg text-text-muted leading-relaxed font-sans mb-8">
-              Get KubeTimer up and running in your cluster in minutes. We support installation via Helm charts, raw manifests, or Operator Lifecycle Manager (OLM).
+              Get Kubetimer up and running in your cluster in minutes. We support installation via Helm charts, raw manifests, or Operator Lifecycle Manager (OLM).
             </p>
 
             {/* Prerequisites */}
             <div className="border-t border-border-color pt-8">
               <h2 className="font-display text-2xl font-bold text-text-main mb-4">Prerequisites</h2>
               <p className="text-text-main leading-relaxed font-sans">
-                Before installing KubeTimer, ensure your environment meets the following requirements:
+                Before installing Kubetimer, ensure your environment meets the following requirements:
               </p>
               <ul className="list-disc list-inside space-y-2 ml-2 text-text-main font-sans mt-4">
                 <li>Kubernetes cluster version <strong>1.19+</strong></li>
@@ -121,15 +121,15 @@ export default function DocsPage() {
                 Using Helm (Recommended)
               </h2>
               <p className="text-text-main leading-relaxed font-sans mb-4">
-                The preferred way to install KubeTimer is via our official Helm chart. This method ensures all CRDs and RBAC permissions are correctly configured.
+                The preferred way to install Kubetimer is via our official Helm chart. This method ensures all CRDs and RBAC permissions are correctly configured.
               </p>
               <div className="rounded-lg bg-code-bg shadow-warm overflow-hidden border border-[#1f1b16] my-6">
                 <div className="flex items-center justify-between px-4 py-2 bg-[#1f1b16] border-b border-[#3c3836]">
                   <span className="text-xs text-text-muted font-mono">bash</span>
-                  <CopyButton text={`# 1. Add the KubeTimer Helm repository\nhelm repo add kubetimer https://charts.kubetimer.io\n\n# 2. Update your local Helm chart repository cache\nhelm repo update\n\n# 3. Install KubeTimer into the 'kubetimer-system' namespace\nhelm install kubetimer kubetimer/kubetimer \\\n  --namespace kubetimer-system \\\n  --create-namespace`} />
+                  <CopyButton text={`# 1. Add the Kubetimer Helm repository\nhelm repo add Kubetimer https://charts.Kubetimer.io\n\n# 2. Update your local Helm chart repository cache\nhelm repo update\n\n# 3. Install Kubetimer into the 'Kubetimer-system' namespace\nhelm install Kubetimer Kubetimer/Kubetimer \\\n  --namespace Kubetimer-system \\\n  --create-namespace`} />
                 </div>
                 <div className="p-4 overflow-x-auto custom-scrollbar">
-                  <pre className="font-mono text-sm text-code-text"><code><span className="text-[#7c6f64]"># 1. Add the KubeTimer Helm repository</span>{'\n'}helm repo add kubetimer https://charts.kubetimer.io{'\n\n'}<span className="text-[#7c6f64]"># 2. Update your local Helm chart repository cache</span>{'\n'}helm repo update{'\n\n'}<span className="text-[#7c6f64]"># 3. Install KubeTimer into the 'kubetimer-system' namespace</span>{'\n'}helm install kubetimer kubetimer/kubetimer \{'\n'}  --namespace kubetimer-system \{'\n'}  --create-namespace</code></pre>
+                  <pre className="font-mono text-sm text-code-text"><code><span className="text-[#7c6f64]"># 1. Add the Kubetimer Helm repository</span>{'\n'}helm repo add Kubetimer https://charts.Kubetimer.io{'\n\n'}<span className="text-[#7c6f64]"># 2. Update your local Helm chart repository cache</span>{'\n'}helm repo update{'\n\n'}<span className="text-[#7c6f64]"># 3. Install Kubetimer into the 'Kubetimer-system' namespace</span>{'\n'}helm install Kubetimer Kubetimer/Kubetimer \{'\n'}  --namespace Kubetimer-system \{'\n'}  --create-namespace</code></pre>
                 </div>
               </div>
 
@@ -158,10 +158,10 @@ export default function DocsPage() {
               <div className="rounded-lg bg-code-bg shadow-warm overflow-hidden border border-[#1f1b16] my-6">
                 <div className="flex items-center justify-between px-4 py-2 bg-[#1f1b16] border-b border-[#3c3836]">
                   <span className="text-xs text-text-muted font-mono">bash</span>
-                  <CopyButton text="kubectl get pods -n kubetimer-system" />
+                  <CopyButton text="kubectl get pods -n Kubetimer-system" />
                 </div>
                 <div className="p-4 overflow-x-auto custom-scrollbar">
-                  <pre className="font-mono text-sm text-code-text"><code>kubectl get pods -n kubetimer-system</code></pre>
+                  <pre className="font-mono text-sm text-code-text"><code>kubectl get pods -n Kubetimer-system</code></pre>
                 </div>
               </div>
               <p className="text-text-main leading-relaxed font-sans mb-4">
@@ -169,7 +169,7 @@ export default function DocsPage() {
               </p>
               <div className="rounded-lg bg-[#f5f2f0] border border-border-color p-4 my-4 font-mono text-sm text-text-main overflow-x-auto">
                 NAME                             READY   STATUS    RESTARTS   AGE<br />
-                kubetimer-controller-manager-0   1/1     Running   0          2m
+                Kubetimer-controller-manager-0   1/1     Running   0          2m
               </div>
             </div>
 

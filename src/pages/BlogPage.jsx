@@ -3,28 +3,16 @@ import Layout from '../components/Layout'
 
 const posts = [
   {
-    date: 'May 12, 2024',
+    date: 'December, 2025',
     type: 'Release',
-    title: 'v1.2.0: Introducing Precision TTL',
-    excerpt: "We've refactored the reconciliation loop to support second-based precision, moving away from the minute-based ticker. This reduces zombie resource time by an average of 45 seconds per cycle.",
+    title: 'v0.1: The time-based version',
+    excerpt: "Historical note from Kubetimer v0.1. This initial version tried to solve the problem of temporary applications, but failed to do it efficiently. The operator would check every 5 minutes for expired resources, causing unnecessary resource consumption, applications checks and, the worse: could not do it precisely.",
   },
   {
-    date: 'April 03, 2024',
-    type: 'Case Study',
-    title: 'Cutting Cloud Costs by 40% at FinTechScale',
-    excerpt: 'How a mid-sized fintech startup implemented aggressive TTL policies on their preview environments to slash their AWS bill, without disrupting developer velocity.',
-  },
-  {
-    date: 'March 15, 2024',
-    type: 'Engineering',
-    title: 'The Architecture of Event-Driven Operators',
-    excerpt: 'A deep dive into why we chose an event-driven model over traditional polling for KubeTimer. We explore the Go code structure, the Informer pattern, and performance implications.',
-  },
-  {
-    date: 'Feb 28, 2024',
+    date: 'April, 2026',
     type: 'General',
     title: 'Hello, World.',
-    excerpt: 'Announcing KubeTimer v1.0. We are building a simple, open-source tool to solve the complex problem of resource lifecycle management in Kubernetes.',
+    excerpt: 'Announcing Kubetimer v0.1. We are building a simple, open-source tool to solve the complex problem of resource lifecycle management in Kubernetes.',
   },
 ]
 
@@ -36,7 +24,7 @@ export default function BlogPage() {
         <div className="w-full max-w-[700px] mb-16 text-center md:text-left">
           <h2 className="font-display font-black text-5xl md:text-6xl text-text-main mb-6 tracking-tight leading-none">The Journal</h2>
           <p className="font-display italic text-xl md:text-2xl text-text-muted font-normal leading-relaxed">
-            Engineering notes, release logs, and case studies from the KubeTimer maintainers.
+            Engineering notes, release logs, and case studies from the Kubetimer maintainers.
           </p>
         </div>
 
@@ -62,13 +50,6 @@ export default function BlogPage() {
               </div>
             </article>
           ))}
-
-          {/* Load More */}
-          <div className="flex justify-center pt-8 border-t border-primary/20">
-            <button className="font-sans text-text-muted hover:text-primary transition-colors text-sm font-bold tracking-wide uppercase">
-              Load older entries
-            </button>
-          </div>
         </div>
       </main>
     </Layout>
