@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
+import kubetimerLogo from '/kubetimer-logo.jpg'
 
 const GitHubIcon = () => (
   <svg aria-hidden="true" className="h-5 w-5 fill-current" viewBox="0 0 24 24">
@@ -14,8 +15,11 @@ export default function Nav() {
     <header className="sticky top-0 z-50 w-full border-b border-stone-200 bg-background-light/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-[960px] items-center justify-between px-6 lg:px-0">
         <Link className="flex items-center gap-2 group" to="/">
-          <span className="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform duration-300">schedule</span>
-          <span className="font-serif text-xl font-black tracking-tight text-text-main">KubeTimer</span>
+          <div className="image-container relative w-8 h-8">
+            <img src={kubetimerLogo} alt="Kubetimer Logo"/>
+          </div>
+          {/* <span className="material-symbols-outlined text-primary group-hover:rotate-12 transition-transform duration-300">schedule</span> */}
+          <span className="font-serif text-xl font-black tracking-tight text-text-main">Kubetimer</span>
         </Link>
         <nav className="hidden md:flex items-center gap-8">
           <Link className="text-sm font-bold text-text-main hover:text-primary transition-colors" to="/docs">Docs</Link>
